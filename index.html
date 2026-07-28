@@ -149,12 +149,19 @@
     }
 
     .social-img {
-      filter: brightness(0) invert(1);
       transition: transform 0.3s ease, filter 0.3s ease;
+    }
+    .social-img-x {
+      filter: brightness(0) invert(1);
     }
     a:hover .social-img {
       transform: scale(1.08);
+    }
+    a:hover .social-img-x {
       filter: brightness(0) invert(1) drop-shadow(0 0 8px rgba(0, 140, 69, 0.6));
+    }
+    a:hover .social-img-tg {
+      filter: drop-shadow(0 0 8px rgba(38, 165, 228, 0.55));
     }
 
     #toast {
@@ -186,10 +193,10 @@
       </nav>
       <div class="flex items-center gap-3">
         <a href="https://t.me/c1a0hood" target="_blank" rel="noopener noreferrer" aria-label="Telegram" class="w-9 h-9 flex items-center justify-center rounded-full hover:bg-white/5 transition-colors">
-          <img src="tg.png" alt="Telegram" class="w-5 h-5 social-img object-contain" />
+          <img src="./tg.png" alt="Telegram" width="20" height="20" class="w-5 h-5 social-img social-img-tg object-contain" />
         </a>
         <a href="https://x.com/c1a0hood" target="_blank" rel="noopener noreferrer" aria-label="X / Twitter" class="w-9 h-9 flex items-center justify-center rounded-full hover:bg-white/5 transition-colors">
-          <img src="x.png" alt="X" class="w-5 h-5 social-img object-contain" />
+          <img src="./x.png" alt="X" width="20" height="20" class="w-5 h-5 social-img social-img-x object-contain" />
         </a>
         <a href="https://app.uniswap.org/swap?chain=robinhood&outputCurrency=0x1c132877e089C68eeE314f97D499a15D772AE9b0" target="_blank" rel="noopener noreferrer" class="btn-primary hidden sm:inline-flex items-center px-4 py-2 rounded-full text-sm font-semibold text-white tracking-wide">
           Buy Now
@@ -341,15 +348,7 @@
         </div>
 
         <div class="reveal glass rounded-2xl overflow-hidden p-1 sm:p-2">
-          <iframe
-            id="dex-embed"
-            title="DexScreener $CIAO Chart"
-            src="https://dexscreener.com/robinhood/0x1c132877e089C68eeE314f97D499a15D772AE9b0?embed=1&theme=dark&trades=0&info=0"
-            class="w-full rounded-xl bg-black/40"
-            style="height: min(640px, 70vh); border: 0;"
-            allow="clipboard-write"
-            loading="lazy"
-          ></iframe>
+          <style>#dexscreener-embed{position:relative;width:100%;padding-bottom:125%;}@media(min-width:1400px){#dexscreener-embed{padding-bottom:65%;}}#dexscreener-embed iframe{position:absolute;width:100%;height:100%;top:0;left:0;border:0;}</style><div id="dexscreener-embed"><iframe src="https://dexscreener.com/robinhood/0x9276e59d83F9A5D3FE96bfbe21f66CD079b3aE78?embed=1&loadChartSettings=0&chartLeftToolbar=0&chartTheme=dark&theme=dark&chartStyle=0&chartType=usd&interval=15"></iframe></div>
         </div>
 
         <div class="reveal mt-8 flex flex-wrap justify-center gap-3">
@@ -373,10 +372,10 @@
         </p>
         <div class="flex items-center justify-center gap-5">
           <a href="https://t.me/c1a0hood" target="_blank" rel="noopener noreferrer" class="glass w-16 h-16 rounded-2xl flex items-center justify-center hover:border-ciao-flag/40 transition-colors" aria-label="Telegram">
-            <img src="tg.png" alt="Telegram" class="w-8 h-8 social-img object-contain" />
+            <img src="./tg.png" alt="Telegram" width="32" height="32" class="w-8 h-8 social-img social-img-tg object-contain" />
           </a>
           <a href="https://x.com/c1a0hood" target="_blank" rel="noopener noreferrer" class="glass w-16 h-16 rounded-2xl flex items-center justify-center hover:border-ciao-cream/30 transition-colors" aria-label="X / Twitter">
-            <img src="x.png" alt="X" class="w-8 h-8 social-img object-contain" />
+            <img src="./x.png" alt="X" width="32" height="32" class="w-8 h-8 social-img social-img-x object-contain" />
           </a>
         </div>
       </div>
